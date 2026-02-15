@@ -1,0 +1,14 @@
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Local Database (important!)
+jobs_israel.db
+
+# Virtual Environment
+venv/
+.venv/
+
+# IDE settings
+.idea/
+.vscode/
